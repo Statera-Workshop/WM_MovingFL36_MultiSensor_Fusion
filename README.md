@@ -8,7 +8,7 @@ Part of the Physical AI Spider Grid (PAI-SG) Phase 2 series of the Statera Worki
 
 | item | function (Taxonomy v0.8) | learning paradigm | evidence_level | S verdict (seed 777) | value |
 |---|---|---|---|---|---|
-| Multi_Sensor_World_Model | M04 prediction.world_dynamics | self_supervised (future observation) | from_scratch | pass | 0.399 mean over 7 seeds (range 0.332 - 0.433) |
+| Multi_Sensor_World_Model | M04 prediction.world_dynamics | self_supervised (future observation) | from_scratch | pass | 0.407 mean over 9 seeds (range 0.332 - 0.439) |
 
 ## Method
 
@@ -27,6 +27,8 @@ Paper: Generic multi-sensor world model (Phase 2 item name); minimal two-modalit
 | wm_multisens_10k_s782 | 782 | pass | rollout_skill_vs_copy | 0.405 | 0.168 -> 0.129 | 0.03 | eval_skill=0.405, eval_mse_model=646.291, eval_mse_copy_last=1086.370, eval_occ_iou_model=0.461, eval_occ_iou_copy_last=0.448, steps=10000, peak_vram_gb=0.160, params=757314 |
 | wm_multisens_10k_s783 | 783 | pass | rollout_skill_vs_copy | 0.411 | 0.166 -> 0.128 | 0.03 | eval_skill=0.411, eval_mse_model=639.647, eval_mse_copy_last=1086.370, eval_occ_iou_model=0.497, eval_occ_iou_copy_last=0.473, steps=10000, peak_vram_gb=0.160, params=757314 |
 | wm_multisens_10k_s784 | 784 | pass | rollout_skill_vs_copy | 0.433 | 0.169 -> 0.129 | 0.03 | eval_skill=0.433, eval_mse_model=616.218, eval_mse_copy_last=1086.370, eval_occ_iou_model=0.461, eval_occ_iou_copy_last=0.450, steps=10000, peak_vram_gb=0.160, params=757314 |
+| wm_multisens_10k_s785 | 785 | pass | rollout_skill_vs_copy | 0.429 | 0.168 -> 0.129 | 0.03 | eval_skill=0.429, eval_mse_model=620.163, eval_mse_copy_last=1086.370, eval_occ_iou_model=0.465, eval_occ_iou_copy_last=0.455, steps=10000, peak_vram_gb=0.160, params=757314 |
+| wm_multisens_10k_s786 | 786 | pass | rollout_skill_vs_copy | 0.439 | 0.169 -> 0.128 | 0.03 | eval_skill=0.439, eval_mse_model=609.157, eval_mse_copy_last=1086.370, eval_occ_iou_model=0.455, eval_occ_iou_copy_last=0.448, steps=10000, peak_vram_gb=0.160, params=757314 |
 
 S verdict rule: completed; training loss of the last 10 % of the steps <= 0.8 x the first 10 % (1.05 for a fine-tune that starts from a converged model, 0.95-1.0 for adaptation); value >= the job's minimum (stored in `results/<run>/result.json`). `loss.jsonl` holds every step.
 
